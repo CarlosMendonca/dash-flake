@@ -1771,6 +1771,13 @@
     "sha256": "cbaf08d17b24b2f3c4381882c74e25cf683f7ee3afb81d1e95d2ddcdb442ffe8"
   },
   {
+    "version": "3.52.0-0.1.pre",
+    "channel": "beta",
+    "system": "aarch64-darwin",
+    "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/macos/flutter_macos_arm64_3.52.0-0.1.pre-beta.zip",
+    "sha256": "88f6b3c2a8bce6d1f2eb785aa13ac4849ddbdcbb4c4d0002eded5c55322738b1"
+  },
+  {
     "version": "3.6.0-0.1.pre",
     "channel": "beta",
     "system": "aarch64-darwin",
@@ -4835,6 +4842,13 @@
     "system": "x86_64-linux",
     "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.51.0-0.3.pre-beta.tar.xz",
     "sha256": "fc95c1a7dea918239fcbf05f1b68481276c28690c766b6bfb511f7ec3051473f"
+  },
+  {
+    "version": "3.52.0-0.1.pre",
+    "channel": "beta",
+    "system": "x86_64-linux",
+    "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.52.0-0.1.pre-beta.tar.xz",
+    "sha256": "582130939da35eb0bfacc16f7d026799f2ba69c9e4927aaa9721200855e19e64"
   },
   {
     "version": "3.6.0-0.1.pre",

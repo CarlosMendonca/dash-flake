@@ -3038,6 +3038,13 @@
     "sha256": "882db27e5f76ab2f7a40dee36884543bd6a5a26bf85d355387ff25ab74ee7844"
   },
   {
+    "version": "3.14.4",
+    "channel": "stable",
+    "system": "aarch64-darwin",
+    "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-macos-arm64-release.zip",
+    "sha256": "8f90ada4add20fd8adcccc5655b69f8034429de824f56610d9dc1293ff322f51"
+  },
+  {
     "version": "3.15.0-10.0.dev",
     "channel": "dev",
     "system": "aarch64-darwin",
@@ -3106,6 +3113,13 @@
     "system": "aarch64-darwin",
     "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-210.0.dev/sdk/dartsdk-macos-arm64-release.zip",
     "sha256": "81ba224476515229d0647b10b84212dafe7b1b092d6f23a8dbef496e9c26102b"
+  },
+  {
+    "version": "3.15.0-235.1.beta",
+    "channel": "beta",
+    "system": "aarch64-darwin",
+    "url": "https://storage.googleapis.com/dart-archive/channels/beta/release/3.15.0-235.1.beta/sdk/dartsdk-macos-arm64-release.zip",
+    "sha256": "9f79ff254e8c9ccdef514afb26c7d6a33de7431e73434ee412af54ebde89ea20"
   },
   {
     "version": "3.15.0-27.0.dev",
@@ -11788,6 +11802,13 @@
     "sha256": "648ebde962aab334099dcb5f9bbbce7c58e7b89a343ae8b28290c9723bfabe02"
   },
   {
+    "version": "3.14.4",
+    "channel": "stable",
+    "system": "x86_64-linux",
+    "url": "https://storage.googleapis.com/dart-archive/channels/stable/release/3.14.4/sdk/dartsdk-linux-x64-release.zip",
+    "sha256": "182f6749b1e8c5e3dd7befbed531e0ef99b63f6880b4caba99f6719b503d5070"
+  },
+  {
     "version": "3.15.0-10.0.dev",
     "channel": "dev",
     "system": "x86_64-linux",
@@ -11856,6 +11877,13 @@
     "system": "x86_64-linux",
     "url": "https://storage.googleapis.com/dart-archive/channels/dev/release/3.15.0-210.0.dev/sdk/dartsdk-linux-x64-release.zip",
     "sha256": "e4663d590121d1c4ed33bc77d50a7f74e4aa79113c68366dd3781c8f90ec1bcf"
+  },
+  {
+    "version": "3.15.0-235.1.beta",
+    "channel": "beta",
+    "system": "x86_64-linux",
+    "url": "https://storage.googleapis.com/dart-archive/channels/beta/release/3.15.0-235.1.beta/sdk/dartsdk-linux-x64-release.zip",
+    "sha256": "f94a3570d44ff715772a132f50b602d5250c890e7f5b601b5ad2f8c7e8577c22"
   },
   {
     "version": "3.15.0-27.0.dev",
